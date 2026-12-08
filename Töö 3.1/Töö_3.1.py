@@ -119,3 +119,4 @@ while True:
     if arv > 20:
         break
 
+# For-tsükkel sobib kõige paremini, sest korduste arv on teada.
